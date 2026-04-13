@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="NUFXevRbIgkkxtlxB1kG">
+    <mxGraphModel dx="2824" dy="1623" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XWX1kRFCruWM71EoFfdh-67" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;" value="STUDENTS&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="100" x="100" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Tiểu sử" vertex="1">
+          <mxGeometry height="40" width="100" x="-100" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Tên" vertex="1">
+          <mxGeometry height="40" width="100" x="-110" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Năm sinh" vertex="1">
+          <mxGeometry height="40" width="100" x="-110" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="&lt;u&gt;Mã Tác Giả&lt;/u&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="-100" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-32" edge="1" parent="1" source="zJ4boeluloFbs-gjHjDy-25" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="XWX1kRFCruWM71EoFfdh-67" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="410" as="sourcePoint" />
+            <mxPoint x="550" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-34" edge="1" parent="1" source="zJ4boeluloFbs-gjHjDy-20" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="XWX1kRFCruWM71EoFfdh-67" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="390" as="sourcePoint" />
+            <mxPoint x="510" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-35" edge="1" parent="1" source="zJ4boeluloFbs-gjHjDy-23" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="230" as="sourcePoint" />
+            <mxPoint x="100" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zJ4boeluloFbs-gjHjDy-36" edge="1" parent="1" source="zJ4boeluloFbs-gjHjDy-24" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40" y="100" as="sourcePoint" />
+            <mxPoint x="100" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
